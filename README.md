@@ -28,9 +28,9 @@
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| [**Gestión de Inventario**](https://github.com/AntonioManuelRodriguez/Sistema-de-gesti-n-DAM) | App de escritorio para controlar el stock: altas, bajas, edición y panel de indicadores | Java 17 · JavaFX · Maven · MySQL |
-| [**Garage 🏁**](https://github.com/AntonioManuelRodriguez/SpotifyMarketplace) | Tema para Spotify con Spicetify, con 4 looks de coches y un menú para personalizarlo en directo | CSS · JavaScript · Spicetify |
-| [**Portfolio**](https://github.com/AntonioManuelRodriguez/PortFolio-Astro-AMRP) | Mi web personal, migrada de HTML/CSS a Astro | Astro · HTML · CSS |
+| [**Gestión de Inventario**](https://github.com/AntonioManuelRodriguez/inventory-manager-javafx) | App de escritorio para controlar el stock: altas, bajas, edición y panel de indicadores | Java 17 · JavaFX · Maven · MySQL |
+| [**Garage 🏁**](https://github.com/AntonioManuelRodriguez/spicetify-garage-theme) | Tema para Spotify con Spicetify, con 4 looks de coches y un menú para personalizarlo en directo | CSS · JavaScript · Spicetify |
+| [**Portfolio**](https://github.com/AntonioManuelRodriguez/portfolio-astro) | Mi web personal, migrada de HTML/CSS a Astro | Astro · HTML · CSS |
 | [**Agencia Espacial**](https://github.com/jfg96/agencia-espacial) *(en equipo)* | CRUD de una agencia espacial; yo hice la capa de interfaz con 6 módulos | Java · JavaFX |
 | [**Hospital**](https://github.com/jfg96/hospital) *(en equipo)* | Gestión de un hospital por consola; yo hice la interfaz conectada a los DAO | Java · JDBC · SQLite |
 
