@@ -28,6 +28,7 @@
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| [**Garage Log 🏁**](https://github.com/AntonioManuelRodriguez/garage-log-javafx) | App de escritorio para gestionar coches: modificaciones, mantenimiento con avisos y gastos con gráficas | Java 17 · JavaFX · SQLite · JUnit 5 · CI |
 | [**Gestión de Inventario**](https://github.com/AntonioManuelRodriguez/inventory-manager-javafx) | App de escritorio para controlar el stock: altas, bajas, edición y panel de indicadores | Java 17 · JavaFX · Maven · MySQL |
 | [**Garage 🏁**](https://github.com/AntonioManuelRodriguez/spicetify-garage-theme) | Tema para Spotify con Spicetify, con 4 looks de coches y un menú para personalizarlo en directo | CSS · JavaScript · Spicetify |
 | [**Portfolio**](https://github.com/AntonioManuelRodriguez/portfolio-astro) | Mi web personal, migrada de HTML/CSS a Astro | Astro · HTML · CSS |
