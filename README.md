@@ -6,11 +6,9 @@
 ### 🧑‍💻 Sobre mí
 
 - 🎓 Estudio **DAM** (FP Dual) en el IES Delgado Hernández.
-- 🏫 Hago las prácticas en el **IES El Valle** (Hinojos, Huelva).
 - 🛠️ Antes hice **Sistemas Microinformáticos** en el IES Torre del Rey.
 - 🌱 Ahora mismo: Java y JavaFX, bases de datos y desarrollo web con Astro.
-- 🚗 Fuera del código: coches, tuning y personalizar todo lo que pillo (Spotify, el escritorio…).
-
+  
 ### 🧰 Tecnologías
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
