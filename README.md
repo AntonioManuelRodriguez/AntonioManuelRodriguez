@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Antonio Manuel (Kyle) 👋</h1>
+<h1 align="center">Hola, soy Antonio Manuel  👋</h1>
 <p align="center">Estudiante de <b>Desarrollo de Aplicaciones Multiplataforma</b> · Huelva, España</p>
 
 ---
