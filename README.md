@@ -27,7 +27,7 @@
 ### 🚧 Proyectos en curso
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| [**Support-ai**](https://github.com/AntonioManuelRodriguez/support-ai.git) | App de escritorio para gestionar coches: modificaciones, mantenimiento con avisos y gastos con gráficas | Java 17 · JavaFX · SQLite · JUnit 5 · CI |
+| [**Support-ai**](https://github.com/AntonioManuelRodriguez/support-ai.git) | Soporte atraves de un agente de IA: Soporte de IA que sirve para llevar a cabo tareas como seguimiento de pedidos, preguntas frecuentes y ayudar en la "empresa" | Java 25 · JavaFX · PostSQL · JUnit 5 · CI · ollama 3.5 |
 
 ### 🚀 Proyectos destacados
 
