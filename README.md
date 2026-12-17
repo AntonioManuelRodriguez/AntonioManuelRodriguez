@@ -24,6 +24,11 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+### 🚧 Proyectos en curso
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [**Garage Log 🏁**](https://github.com/AntonioManuelRodriguez/garage-log-javafx) | App de escritorio para gestionar coches: modificaciones, mantenimiento con avisos y gastos con gráficas | Java 17 · JavaFX · SQLite · JUnit 5 · CI |
+
 ### 🚀 Proyectos destacados
 
 | Proyecto | Qué es | Stack |
